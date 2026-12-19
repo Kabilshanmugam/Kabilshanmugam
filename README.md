@@ -19,7 +19,7 @@ I am building my skills in cloud infrastructure, automation, and CI/CD through s
 
 ## Featured Project
 
-### ShopPulse-Ops
+### [ShopPulse-Ops](projects/ShopPulse-Ops/)
 
 A hands-on AWS and DevOps project focused on deploying a containerized application using automated infrastructure and CI/CD.
 
@@ -30,6 +30,18 @@ A hands-on AWS and DevOps project focused on deploying a containerized applicati
 - Deployment rollback practice and resource cleanup
 
 *Project is currently in development.*
+
+## Learning Portfolio
+
+| Project | Focus |
+|---|---|
+| [Linux Automation](projects/linux-bash-automation/) | Bash, system health |
+| [Docker CI/CD](projects/docker-cicd-pipeline/) | Containers, automated tests |
+| [AWS Infrastructure](projects/terraform-aws-infrastructure/) | Terraform, VPC, EC2 |
+| [IAM Security](projects/aws-iam-security/) | Least privilege, OIDC |
+| [AWS Monitoring](projects/aws-monitoring-alerting/) | CloudWatch, SNS |
+
+[Browse all six AI-assisted learning projects](projects/). Cloud deployment and hands-on validation are in progress.
 
 ## Currently Learning
 
