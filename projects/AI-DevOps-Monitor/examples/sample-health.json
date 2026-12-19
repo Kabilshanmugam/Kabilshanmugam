@@ -1,0 +1,11 @@
+{
+  "hostname": "sample-linux-server",
+  "timestamp_utc": "2026-01-01T00:00:00Z",
+  "platform": "Linux",
+  "load_1m": 0.18,
+  "cpu_count": 2,
+  "memory_total_bytes": 8589934592,
+  "memory_available_bytes": 4294967296,
+  "memory_used_percent": 50,
+  "filesystems": [{"mount": "/", "total_bytes": 107374182400, "free_bytes": 5368709120, "used_percent": 95}]
+}
