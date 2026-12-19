@@ -1,0 +1,2 @@
+# Docker CI/CD
+AI-assisted learning sample. Python HTTP app → unit test → Docker image. Run `python -m unittest`, `docker build -t demo .`, then `docker run --rm -p 8080:8080 demo`. Visit localhost:8080. CI is defined in the repository root workflow.
