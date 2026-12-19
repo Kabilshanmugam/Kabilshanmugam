@@ -1,0 +1,2 @@
+# ShopPulse-Ops
+AI-assisted learning sample, not production experience. Python product API → Docker → ECR → ECS Fargate → CloudWatch. Run `python app.py` locally, or build the Dockerfile. Infrastructure example provisions an ECS cluster, ECR repository and log group; task/service deployment and networking are follow-up exercises. Run terraform init, validate and plan before applying. AWS resources may incur charges; empty ECR and destroy lab resources after practice.
