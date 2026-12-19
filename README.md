@@ -36,12 +36,13 @@ A hands-on AWS and DevOps project focused on deploying a containerized applicati
 | Project | Focus |
 |---|---|
 | [Linux Automation](projects/linux-bash-automation/) | Bash, system health |
+| [AI-DevOps-Monitor](projects/AI-DevOps-Monitor/) | Python, Bash, SSH, monitoring, optional AI |
 | [Docker CI/CD](projects/docker-cicd-pipeline/) | Containers, automated tests |
 | [AWS Infrastructure](projects/terraform-aws-infrastructure/) | Terraform, VPC, EC2 |
 | [IAM Security](projects/aws-iam-security/) | Least privilege, OIDC |
 | [AWS Monitoring](projects/aws-monitoring-alerting/) | CloudWatch, SNS |
 
-[Browse all six AI-assisted learning projects](projects/). Cloud deployment and hands-on validation are in progress.
+[Browse all seven learning projects](projects/). Cloud deployment and hands-on validation are in progress.
 
 ## Currently Learning
 
