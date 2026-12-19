@@ -1,0 +1,2 @@
+# IAM and OIDC
+AI-assisted learning sample. GitHub Actions → OIDC → IAM role → scoped S3 read. Replace ACCOUNT_ID and BUCKET in JSON. Create the GitHub OIDC provider in your AWS account first, then use the trust policy for a role and attach the permission policy. Never commit credentials. Review with IAM Access Analyzer. Remove lab role and policy after practice.
