@@ -1,0 +1,2 @@
+# CloudWatch alerting
+AI-assisted learning sample. EC2 CPU → CloudWatch alarm → SNS email. Set instance_id and email variables, run terraform init/validate/plan, then apply only in a lab account. Confirm the email subscription. Alarm and SNS usage may incur charges. Destroy after testing.
