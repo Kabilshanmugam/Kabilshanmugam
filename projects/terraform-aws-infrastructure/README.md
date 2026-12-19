@@ -1,0 +1,2 @@
+# AWS infrastructure
+AI-assisted learning sample. Terraform → VPC → private subnet → EC2. Supply a valid regional AMI ID with `terraform plan -var='ami_id=ami-...'`. Run init, fmt, validate, plan before applying. EC2 incurs charges; destroy after practice. No public IP or inbound SSH.
