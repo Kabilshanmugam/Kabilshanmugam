@@ -1,0 +1,2 @@
+# Linux health check
+AI-assisted learning sample. Run `bash health.sh` on Linux. Reports uptime, disk, memory and load; no files are deleted. Test with `bash -n health.sh`. Architecture: OS metrics → shell → terminal. Review output and explain each command.
